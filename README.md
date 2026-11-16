@@ -64,7 +64,8 @@ CGPA: 7.46
 
 ## 🏆 Certifications  
 
-- ☁️ **AWS Certified Solutions Architect – Associate**  
+- ☁️ **AWS Certified Solutions Architect – Associate**
+- ☁️ **AWS Certified Developer – Associate** 
 - ☁️ **AWS Certified Cloud Practitioner**  
 - 🔹 **Microsoft Azure Fundamentals (AZ-900)**  
 - ☁️ **AWS Academy Graduate – Cloud Foundations & Cloud Architecting**  
@@ -75,12 +76,12 @@ CGPA: 7.46
 ## 🌟 Featured Projects  
 
 **AWS S3 Cloud Storage System** (Python, Flask, AWS S3, Boto3)  
-- Engineered secure file-handling web app using pre-signed URLs  
+- Engineered a secure file-handling web app using pre-signed URLs  
 - Maintains **99.99% uptime** protecting 750+ files  
 - Responsive Bootstrap 5 dashboard with real-time storage stats  
 
 **Node.js CI/CD Automation Pipeline** (GitHub Actions, Git, SSH)  
-- Designed end-to-end CI/CD pipeline automating build, test, and deployment  
+- Designed an end-to-end CI/CD pipeline automating build, test, and deployment  
 - Secure SSH-based deployment to Linux servers with monitoring  
 
 **Serverless To-Do List Application** (AWS Lambda, API Gateway, DynamoDB, CloudWatch)  
