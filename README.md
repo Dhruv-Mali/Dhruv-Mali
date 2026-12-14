@@ -75,6 +75,11 @@ CGPA: 7.46
 
 ## 🌟 Featured Projects  
 
+**IT Helpdesk Ticket Management System — MERN Stack & DevOps** (React.js, Node.js, Express.js, MongoDB, Docker, Docker Compose, Nginx, Ubuntu Linux, JWT, SMTP)  
+- Deployed a centralized IT helpdesk on Ubuntu using Docker Compose, Nginx, persistent storage, environment variables, and container networking  
+- Implemented employee, engineer, and admin roles with automated ticket assignment, SLA monitoring, SMTP notifications, and file attachments  
+- Secured access with JWT authentication, bcrypt hashing, API rate limiting, and audit logging  
+
 **ServerHub — Linux Infrastructure Management & DevOps Automation** (Linux, Docker, Ansible, Kubernetes, GitHub Actions, Prometheus, PostgreSQL, Redis, HashiCorp Vault)  
 - Built a centralized Linux server management platform with real-time monitoring, SSH administration, systemd management, security scanning, and automated infrastructure operations  
 - Integrated Ansible, Docker Compose, GitHub Actions CI/CD, Prometheus, and Redis for deployment automation, monitoring, and background task execution  
