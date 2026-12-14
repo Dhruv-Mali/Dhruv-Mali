@@ -75,6 +75,11 @@ CGPA: 7.46
 
 ## 🌟 Featured Projects  
 
+**ServerHub — Linux Infrastructure Management & DevOps Automation** (Linux, Docker, Ansible, Kubernetes, GitHub Actions, Prometheus, PostgreSQL, Redis, HashiCorp Vault)  
+- Built a centralized Linux server management platform with real-time monitoring, SSH administration, systemd management, security scanning, and automated infrastructure operations  
+- Integrated Ansible, Docker Compose, GitHub Actions CI/CD, Prometheus, and Redis for deployment automation, monitoring, and background task execution  
+- Implemented secure multi-tenant architecture with RBAC, 2FA, HashiCorp Vault, PostgreSQL Row-Level Security, and mTLS-based telemetry collection  
+
 **AWS S3 Cloud Storage System** (Python, Flask, AWS S3, Boto3)  
 - Engineered a secure file-handling web app using pre-signed URLs  
 - Maintains **99.99% uptime** protecting 750+ files  
