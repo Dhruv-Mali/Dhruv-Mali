@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 272" width="1100" height="272">
+<title>Dhruv Mali | Systems, security and cloud infrastructure</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#091525"/><stop offset="1" stop-color="#102e46"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8acaff" opacity=".22"/></pattern>
+<linearGradient id="top" x2="1" y2="1"><stop stop-color="#24789b"/><stop offset="1" stop-color="#132e54"/></linearGradient>
+</defs>
+<rect width="1100" height="272" rx="18" fill="url(#bg)"/>
+<rect x="542" width="558" height="272" rx="18" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif">
+<text x="54" y="68" font-family="monospace" font-size="18" letter-spacing="3" fill="#63f4cf">~/ CLOUD &amp; DEVOPS</text>
+<text x="50" y="154" font-size="84" font-weight="bold" letter-spacing="-4" fill="#f4fbff">Dhruv Mali<tspan fill="#63f4cf">.</tspan></text>
+<text x="54" y="212" font-size="30" fill="#c2d7e9">System &amp; Security Engineer</text></g>
+<g fill="none" stroke="#42c5df" stroke-width="1.5">
+<path d="M580 169h67l177-92 185 94h91M567 202h92l166-86 158 82h117M642 272l276-143 97-50h85M670 0l345 177M968 0L693 143"/>
+</g><circle cx="647" cy="169" r="5" stroke="#63f4cf" stroke-width="2" fill="#113049"/><circle cx="1015" cy="79" r="5" stroke="#63f4cf" stroke-width="2" fill="#113049"/><circle cx="983" cy="198" r="5" stroke="#63f4cf" stroke-width="2" fill="#113049"/><circle cx="705" cy="137" r="5" stroke="#63f4cf" stroke-width="2" fill="#113049"/><circle cx="939" cy="15" r="5" stroke="#63f4cf" stroke-width="2" fill="#113049"/><circle cx="720" cy="232" r="5" stroke="#63f4cf" stroke-width="2" fill="#113049"/><g transform="translate(827 147)" stroke="#74d9ff" stroke-linejoin="round" stroke-width="1.6">
+<path d="M-108 0v25L0 80l108-55V0" fill="#0b1a34"/>
+<path d="M0 55v25l108-55V0" fill="#164567"/>
+<path d="M-108 0L0 -55 108 0 0 55Z" fill="url(#top)"/>
+<path d="M-91 21l32 16m8 4 7 4M19 58l71-36" stroke="#62fcd1" stroke-width="4"/>
+</g><g transform="translate(827 108)" stroke="#74d9ff" stroke-linejoin="round" stroke-width="1.6">
+<path d="M-108 0v25L0 80l108-55V0" fill="#0b1a34"/>
+<path d="M0 55v25l108-55V0" fill="#164567"/>
+<path d="M-108 0L0 -55 108 0 0 55Z" fill="url(#top)"/>
+<path d="M-91 21l32 16m8 4 7 4M19 58l71-36" stroke="#62fcd1" stroke-width="4"/>
+</g><g transform="translate(827 69)" stroke="#74d9ff" stroke-linejoin="round" stroke-width="1.6">
+<path d="M-108 0v25L0 80l108-55V0" fill="#0b1a34"/>
+<path d="M0 55v25l108-55V0" fill="#164567"/>
+<path d="M-108 0L0 -55 108 0 0 55Z" fill="url(#top)"/>
+<path d="M-91 21l32 16m8 4 7 4M19 58l71-36" stroke="#62fcd1" stroke-width="4"/>
+</g><g transform="translate(827 69) scale(1 .56)" fill="none" stroke="#70ffdc" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -59 Q20 -40 50 -38V-10Q50 30 0 61Q-50 30 -50 -10V-38Q-20 -40 0 -59Z"/><path d="M-21 -3L-5 15 23 -16"/></g></svg>

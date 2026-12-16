@@ -1,104 +1,105 @@
-# 👋 Hi, I'm Dhruv Mali  
+![Dhruv Mali — System & Security Engineer working in Cloud and DevOps](./profile.svg)
 
-**System & Security Engineer** | Cloud & Devops Specialist  
-🌍 Surat, Gujarat, India  
-📧 [dhruvmali9039@gmail.com](mailto:dhruvmali9039@gmail.com)  
-📱 +91 89802 37478  
-🔗 [Portfolio](https://malidhruv.netlify.app) | [LinkedIn](https://linkedin.com/in/Dhruv-Mali10) | [GitHub](https://github.com/Dhruv-Mali)  
+<p align="center">
+  <a href="https://malidhruv.netlify.app">Portfolio ↗</a> &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/Dhruv-Mali10">LinkedIn ↗</a> &nbsp; · &nbsp;
+  <a href="mailto:dhruvmali9039@gmail.com">Email me</a>
+</p>
+
+I’m based in Surat, India. I manage AWS infrastructure and Linux servers at **Parul University**, where I help protect **8,000+ endpoints** with CrowdStrike Falcon. I build tools that help IT teams deploy applications, monitor services and respond to incidents.
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Dhruv-Mali/Server-Hub">ServerHub ↗</a></h3>
+<p>Manage Linux services, monitor hosts and run Ansible jobs from one dashboard. Role-based permissions and Vault control access to servers and secrets.</p>
+<code>Ansible</code> <code>Vault</code> <code>Prometheus</code>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Dhruv-Mali/k8s-gitops-observability">Kubernetes GitOps ↗</a></h3>
+<p>Deploy a Node.js API from Git with Argo CD. Prometheus collects metrics and Grafana shows how the service performs after a release.</p>
+<code>Kubernetes</code> <code>Argo CD</code> <code>Grafana</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/Dhruv-Mali/Help-Desk-Ticket-System">IT helpdesk ↗</a></h3>
+<p>Route tickets to engineers automatically, track SLA deadlines and email employees when requests change. Deployed on Ubuntu behind Nginx.</p>
+<code>MERN</code> <code>Docker Compose</code> <code>Nginx</code>
+</td>
+<td valign="top">
+<h3><a href="https://github.com/Dhruv-Mali/AWS-S3-Cloud-based-File-Storage-and-Sharing-System">S3 file sharing ↗</a></h3>
+<p>Share files through time-limited S3 links and track storage usage across 750+ files in a Flask dashboard.</p>
+<code>Python</code> <code>Boto3</code> <code>Amazon S3</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/Dhruv-Mali/Nodejs-ci-cd-project">Node.js CI/CD ↗</a></h3>
+<p>Automate builds and tests with GitHub Actions, then deploy the application to a Linux server over SSH.</p>
+<code>GitHub Actions</code> <code>Node.js</code> <code>SSH</code>
+</td>
+<td valign="top">
+<h3><a href="https://github.com/Dhruv-Mali/Serverless-To-Do-List-Application">Serverless task manager ↗</a></h3>
+<p>Handle task updates through API Gateway and Lambda. I tuned the DynamoDB schema to keep response times under 100 ms.</p>
+<code>Lambda</code> <code>DynamoDB</code> <code>CloudWatch</code>
+</td>
+</tr>
+</table>
+
+## Experience
+
+**System Engineer · Parul University, System Support Cell**  
+June 2026 – Present
+
+- Manage AWS networking, access policies, databases and email delivery, plus DNS and TLS on Cloudflare.
+- Run Linux workloads on Proxmox VE, manage VM backups and monitor production availability.
+- Investigate endpoint alerts and manage firewall rules, VPNs and access controls.
+
+**Cloud Engineer Intern · Parul University**  
+December 2025 – May 2026
+
+Administered AWS and Linux systems, provisioned VMs on Proxmox and VMware, and investigated CrowdStrike Falcon alerts.
+
+**Full Stack Developer Intern · CALCS**  
+November 2023 – April 2024
+
+Deployed applications on AWS for 50+ users and cut deployment time by **20%** with GitHub Actions.
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Cloud | AWS (IAM, VPC, SES, S3, RDS, Lambda), Azure, Cloudflare |
+| Delivery | Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Argo CD |
+| Systems | Linux, Proxmox VE, VMware, Nginx |
+| Security | CrowdStrike Falcon, Vault, VPNs, firewalls, TLS |
+| Monitoring | Prometheus, Grafana, CloudWatch |
+| Development | Python, Bash, JavaScript, Java, Flask, Django, Node.js, Spring Boot, Bootstrap |
+| Data | PostgreSQL, MySQL, DynamoDB, MongoDB, Redis |
+
+## Certifications
+
+- **AWS Certified** · Solutions Architect – Associate, Developer – Associate, Cloud Practitioner
+- **Microsoft Certified** · Azure Fundamentals (AZ-900)
+
+<details>
+<summary>Additional training and education</summary>
+
+- AWS Academy Graduate – Cloud Foundations and Cloud Architecting
+- Database Management Systems (DBMS) – Master the Fundamentals
+
+**Parul University · Vadodara, Gujarat**
+
+| Degree | Years | CGPA |
+| --- | --- | --- |
+| MCA · Cloud Computing | 2024–2026 | 8.05 |
+| BCA · Full Stack Development | 2021–2024 | 7.46 |
+
+</details>
 
 ---
 
-## 🚀 About Me  
-
-Experienced **Cloud and Cybersecurity Engineer** with hands-on expertise in managing AWS infrastructure, Linux systems, and endpoint security for 8,000+ devices. Skilled in Proxmox virtualization, network security, and CI/CD automation. Holding AWS and Azure certifications with a Master's degree in Cloud Computing.
-
-I specialize in building secure, scalable cloud infrastructure and automating deployment workflows for reliable releases.
-
----
-
-## 🧠 Technical Skills  
-
-- ☁️ **Cloud Platforms:** AWS (SES, IAM, VPC, S3, RDS, CloudWatch), Microsoft Azure, Cloudflare  
-- ⚙️ **DevOps & Automation:** CI/CD Pipelines (GitHub Actions), Docker, Terraform, Shell Scripting, Linux Administration  
-- 💻 **Programming:** Python, JavaScript, Java, Bash  
-- 🗄️ **Databases & Storage:** MySQL, Amazon RDS, AWS S3, DynamoDB  
-- 🧩 **Frameworks & Tools:** Flask, Spring Boot, Django, Bootstrap 5, Node.js  
-- 🔒 **Security & Monitoring:** IAM, VPC, CloudWatch, Cloudflare DNS/CDN/SSL-TLS, CrowdStrike Falcon  
-- 🖥️ **Virtualization:** Proxmox VE, VMware, VM deployment & management  
-- 📊 **Monitoring Tools:** Grafana, CloudWatch  
-
----
-
-## 💼 Experience  
-
-**System Engineer — Parul University – System Support Cell (Jun 2026 – Present)**  
-- Manage AWS cloud infrastructure (SES, IAM, VPC, S3, RDS, CloudWatch) and administer Cloudflare (DNS, CDN, SSL/TLS)  
-- Administer Linux servers and Proxmox virtualization, including VM deployment, backups, and networking  
-- Secure 8,000+ endpoints through continuous monitoring and incident response; manage network security, firewalls, VPNs, and access control  
-- Monitor infrastructure performance, security posture, and high availability across production systems  
-
-**Cloud Engineer Intern — Parul University (Dec 2025 – May 2026)**  
-- Managed AWS infrastructure and performed Linux system administration, improving operational efficiency by **25%**  
-- Monitored endpoint security using **CrowdStrike Falcon** and handled incident response activities  
-- Worked with virtualization tools including **Proxmox VE** and **VMware** for VM setup and management  
-
-**Full Stack Developer Intern — CALCS (Nov 2023 – Apr 2024)**  
-- Delivered and deployed full-stack application features, improving user experience by **25%**  
-- Implemented scalable **AWS solutions** serving 50+ users  
-- Automated deployment workflows using **GitHub Actions**, reducing deployment time by **20%**  
-- Integrated database connectivity and cloud storage into production application pipelines  
-
----
-
-## 🎓 Education  
-
-**Master of Computer Application (Cloud Computing)**  
-Parul University, Vadodara, Gujarat | Aug 2024 – Apr 2026  
-CGPA: 8.05
-
-**Bachelor of Computer Application (Full Stack Development)**  
-Parul University, Vadodara, Gujarat | Aug 2021 – Apr 2024  
-CGPA: 7.46
-
----
-
-## 🏆 Certifications  
-
-- ☁️ **AWS Certified Solutions Architect – Associate**
-- ☁️ **AWS Certified Developer – Associate** 
-- ☁️ **AWS Certified Cloud Practitioner**  
-- 🔹 **Microsoft Azure Fundamentals (AZ-900)**  
-- ☁️ **AWS Academy Graduate – Cloud Foundations & Cloud Architecting**  
-- 💾 **Database Management Systems (DBMS) – Master the Fundamentals**  
-
----
-
-## 🌟 Featured Projects  
-
-**IT Helpdesk Ticket Management System — MERN Stack & DevOps** (React.js, Node.js, Express.js, MongoDB, Docker, Docker Compose, Nginx, Ubuntu Linux, JWT, SMTP)  
-- Deployed a centralized IT helpdesk on Ubuntu using Docker Compose, Nginx, persistent storage, environment variables, and container networking  
-- Implemented employee, engineer, and admin roles with automated ticket assignment, SLA monitoring, SMTP notifications, and file attachments  
-- Secured access with JWT authentication, bcrypt hashing, API rate limiting, and audit logging  
-
-**ServerHub — Linux Infrastructure Management & DevOps Automation** (Linux, Docker, Ansible, Kubernetes, GitHub Actions, Prometheus, PostgreSQL, Redis, HashiCorp Vault)  
-- Built a centralized Linux server management platform with real-time monitoring, SSH administration, systemd management, security scanning, and automated infrastructure operations  
-- Integrated Ansible, Docker Compose, GitHub Actions CI/CD, Prometheus, and Redis for deployment automation, monitoring, and background task execution  
-- Implemented secure multi-tenant architecture with RBAC, 2FA, HashiCorp Vault, PostgreSQL Row-Level Security, and mTLS-based telemetry collection  
-
-**AWS S3 Cloud Storage System** (Python, Flask, AWS S3, Boto3)  
-- Engineered a secure file-handling web app using pre-signed URLs  
-- Maintains **99.99% uptime** protecting 750+ files  
-- Responsive Bootstrap 5 dashboard with real-time storage stats  
-
-**Node.js CI/CD Automation Pipeline** (GitHub Actions, Git, SSH)  
-- Designed an end-to-end CI/CD pipeline automating build, test, and deployment  
-- Secure SSH-based deployment to Linux servers with monitoring  
-
-**Serverless To-Do List Application** (AWS Lambda, API Gateway, DynamoDB, CloudWatch)  
-- Built scalable CRUD operations with **99.9% uptime**  
-- Achieved **60% cost reduction** via auto-scaling  
-- Optimized DynamoDB schema for sub-100ms response times  
-
----
-
-### ✨ "Continuous learning, building, and innovating in Cloud & Security."  
+Working on cloud infrastructure or deployment automation? [Get in touch](mailto:dhruvmali9039@gmail.com) or [browse my repositories](https://github.com/Dhruv-Mali?tab=repositories).
